@@ -1,0 +1,96 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "age": 21,
+      "major": "Computer Science",
+      "courses": [
+        {
+          "courseName": "Algorithms",
+          "grade": "A"
+        },
+        {
+          "courseName": "Data Structures",
+          "grade": "B+"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Eva Brown",
+      "age": 21,
+      "major": "Biology",
+      "courses": [
+        {
+          "courseName": "Genetics",
+          "grade": "A"
+        },
+        {
+          "courseName": "Microbiology",
+          "grade": "A-"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Frank White",
+      "age": 22,
+      "major": "English Literature",
+      "courses": [
+        {
+          "courseName": "Shakespearean Literature",
+          "grade": "B"
+        },
+        {
+          "courseName": "Modernist Literature",
+          "grade": "A"
+        }
+      ]
+    },
+    {
+      "id": "98f9",
+      "name": "Mustafa ",
+      "age": "22",
+      "major": "AI",
+      "courses": [
+        {
+          "courseName": "React",
+          "grade": "B"
+        },
+        {
+          "courseName": "JavaScript",
+          "grade": "C"
+        }
+      ]
+    },
+    {
+      "id": "22a9",
+      "name": "Zakir",
+      "age": "10",
+      "major": "Computer Science",
+      "courses": [
+        {
+          "courseName": "HTML",
+          "grade": "A"
+        },
+        {
+          "courseName": "CSS",
+          "grade": "C"
+        }
+      ]
+    },
+    {
+      "id": "1fb6",
+      "name": "Talha",
+      "age": "40",
+      "major": "Mathematics",
+      "courses": [
+        {
+          "courseName": "JavaScipt",
+          "grade": "B"
+        }
+      ]
+    }
+  ]
+}
